@@ -8,7 +8,7 @@ Guest mode only. Nothing about you is stored on the server. Your taste profile a
 
 ## Stack
 
-- Next.js 15 App Router, TypeScript, Tailwind CSS v4 (tokens matched to qloo.com)
+- Next.js 16 App Router, TypeScript, Tailwind CSS v4 (tokens matched to qloo.com)
 - MapLibre GL with [OpenFreeMap](https://openfreemap.org) Positron, recoloured to the Qloo map palette
 - Qloo Hackathon API (`https://hackathon.api.qloo.com`, `X-Api-Key`)
 - Self-hosted OSRM `foot` profile, reached through `OSRM_BASE_URL` (the base already includes its path token)
