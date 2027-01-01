@@ -9,3 +9,4 @@ research/
 vendor/
 *.qloo.json
 .vercel
+next-env.d.ts
