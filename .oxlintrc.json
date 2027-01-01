@@ -17,6 +17,7 @@
     "es2024": true
   },
   "ignorePatterns": [
+    "**/node_modules/**",
     "docs/**",
     ".next/**",
     "next-env.d.ts",
