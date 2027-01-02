@@ -26,7 +26,8 @@ export function tidyBlurb(text: string | undefined, max = Infinity): string {
   if (!clean) return "";
   // A sentence ends at . ! ? or … followed by a space and a new sentence start
   // (any capital, a digit, a quote or ¡¿), so "4.5 stars" and "x.com" stay whole.
-  const sentences = clean.split(/(?<=[.!?…])\s+(?=[\p{Lu}\p{N}"“'‘(¡¿])/u).map((part) => part.trim()).filter(Boolean);
+  // `clean` has no line breaks, so one marks each split. No lookbehind: Safari before 16.4 throws on it.
+  const sentences = clean.replace(/([.!?…])\s+(?=[\p{Lu}\p{N}"“'‘(¡¿])/gu, "$1\n").split("\n").map((part) => part.trim()).filter(Boolean);
   const whole = sentences.filter((part, index) => !(index > 0 && /(\.\.\.|…)$/.test(part)));
   let out = "";
   for (const sentence of whole) {
