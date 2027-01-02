@@ -30,5 +30,12 @@
     "tailwindcss": "4.1.16",
     "typescript": "7.1.2",
     "vitest": "4.0.5"
-  }
+  },
+  "browserslist": [
+    "chrome 64",
+    "edge 79",
+    "firefox 67",
+    "opera 51",
+    "safari 12"
+  ]
 }
